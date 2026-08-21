@@ -1,0 +1,9 @@
+BOBBIE KIDS — versão leve para GitHub Pages
+
+1. Extraia este ZIP.
+2. No repositório GitHub, escolha Add file > Upload files.
+3. Envie index.html, style.css, script.js e a pasta assets.
+4. Faça o commit na branch main.
+5. Não envie nenhuma pasta source/original: ela não é necessária.
+
+O checkout da Kiwify já está configurado no script.js.
